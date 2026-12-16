@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the research preprint by Zhouding Liu."
+title: "Well-posedness and Stability of Endogenous Default Cascades via the Supercooled Stefan Problem"
+authors:
+  - family-names: Liu
+    given-names: Zhouding
+doi: "10.5281/zenodo.25305555"
+repository-code: "https://github.com/ffxrqyzby954-create/endogenous-default-cascades"
+url: "https://doi.org/10.5281/zenodo.25305555"
+keywords:
+- supercooled Stefan problem
+- Cuchiero–Rigger–Svaluto-Ferro Conjecture 6.10
+- stability under additive perturbations
+- uniqueness of physical solutions
+- minimal solutions
+- McKean–Vlasov equations with positive feedback
+- propagation of chaos
+- endogenous default cascades
+- systemic risk
+- free boundary problems
+preferred-citation:
+  type: unpublished
+  title: "Well-posedness and Stability of Endogenous Default Cascades via the Supercooled Stefan Problem"
+  authors:
+    - family-names: Liu
+      given-names: Zhouding
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25305555"
+  url: "https://doi.org/10.5281/zenodo.25305555"
+  notes: "Research preprint"
